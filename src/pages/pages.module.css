@@ -97,17 +97,49 @@
   font-size: 0.88rem;
 }
 
+.sidebarHead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
 .sidebarTopic {
   display: flex;
   gap: 8px;
   align-items: center;
-  margin-bottom: 12px;
   color: var(--text);
   font-weight: 700;
 }
 
+.sidebarMenuToggle {
+  display: none;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.chevron {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.chevronOpen {
+  transform: rotate(90deg);
+}
+
 .sidebarSection {
-  margin: 14px 0 4px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  margin: 8px 0 2px;
   color: var(--text-muted);
   font-weight: 600;
   font-size: 0.75rem;
@@ -117,6 +149,26 @@
 
 .sidebarSection a {
   color: inherit;
+}
+
+.sidebarSectionToggle {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.sidebarSectionToggle:hover {
+  background: var(--surface-2);
 }
 
 .sidebarLink {
@@ -307,5 +359,17 @@
   .sidebar {
     position: static;
     max-height: none;
+  }
+
+  .sidebarMenuToggle {
+    display: inline-flex;
+  }
+
+  .sidebarNav {
+    display: none;
+  }
+
+  .sidebarNavOpen {
+    display: block;
   }
 }
