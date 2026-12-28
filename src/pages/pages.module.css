@@ -283,6 +283,7 @@
   flex: 1;
   max-width: 48%;
   color: var(--text);
+  overflow-wrap: anywhere;
 }
 
 .pagerLink:hover {
@@ -322,6 +323,28 @@
 
 .barCell {
   min-width: 120px;
+}
+
+@media (max-width: 600px) {
+  .practiceTable tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 96px;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .practiceTable td {
+    border-bottom: none;
+  }
+
+  .practiceTable td:last-child {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
+
+  .practiceTable .barCell {
+    min-width: 0;
+  }
 }
 
 .list {

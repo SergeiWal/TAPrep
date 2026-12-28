@@ -53,7 +53,7 @@ export function PracticePage() {
       </div>
       <h2 className={styles.sectionTitle}>{t('navTopics')}</h2>
       <div className={ui.card}>
-        <table className={styles.table}>
+        <table className={`${styles.table} ${styles.practiceTable}`}>
           <tbody>
             {topics.map((topic) => <TopicPracticeRow key={topic.id} topic={topic} />)}
           </tbody>

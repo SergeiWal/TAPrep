@@ -127,6 +127,13 @@
   .nav {
     order: 3;
     flex-basis: 100%;
+    gap: 2px;
+    scrollbar-width: none;
+  }
+
+  .navLink {
+    padding: 6px;
+    font-size: 0.9rem;
   }
 
   .controls {
