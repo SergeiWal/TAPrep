@@ -1,0 +1,134 @@
+.wrap {
+  display: grid;
+  gap: 20px;
+  max-width: 860px;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.prompt {
+  font-size: 1.05rem;
+}
+
+.options {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.option {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.optionSelected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.optionCorrect {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.optionWrong {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.marker {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  font-size: 0.7rem;
+}
+
+.markerSquare {
+  border-radius: 4px;
+}
+
+.optionSelected .marker {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.optionText {
+  min-width: 0;
+  flex: 1;
+}
+
+.optionText p {
+  margin: 0;
+}
+
+.feedback {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+}
+
+.feedbackCorrect {
+  border: 1px solid var(--success);
+  background: var(--success-soft);
+}
+
+.feedbackWrong {
+  border: 1px solid var(--danger);
+  background: var(--danger-soft);
+}
+
+.feedbackTitle {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.score {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.field {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.field select {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
