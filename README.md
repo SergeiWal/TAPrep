@@ -12,6 +12,9 @@ npm test           # unit tests + content validation (every task's solution is r
 npm run build      # typecheck + production bundle in dist/
 ```
 
+Each push to `master` runs the tests and publishes the build to https://sergeiwal.github.io/TAPrep/
+(`.github/workflows/deploy.yml`).
+
 Stack: React 19, Redux Toolkit, redux-observable (RxJS epics), React Router (hash routing), CSS Modules, CodeMirror,
 Vite, Vitest.
 
